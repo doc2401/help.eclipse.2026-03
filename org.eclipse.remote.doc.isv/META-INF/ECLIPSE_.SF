@@ -1,0 +1,500 @@
+Signature-Version: 1.0
+Created-By: 11.0.24 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: SD2Q1bP8mN1UQMT8K/TgtYuLRfUQDSKv4SuwYdVc72Q=
+SHA-256-Digest-Manifest-Main-Attributes: izYl8Mi3/Wm4Qo3e2qYWknUK2EysELm
+ /5W9SP3qQ6oY=
+
+Name: css/style.css
+SHA-256-Digest: yeSBsllKM65Qa+7WdOYXqRH3Vjkx11jOwPw9i3ZSxg0=
+
+Name: html/reference/api/org/eclipse/remote/ui/RemoteConnectionsLabelPro
+ vider.html
+SHA-256-Digest: ny8S/v5TTMPGIeYh4oyS0ao4HLzjXD1UWf1AlWZH/5U=
+
+Name: plugin.xml
+SHA-256-Digest: IZ7KDkksrJ3Le5TzOJmb5fyrBl08L0h7n5y+o0grAJs=
+
+Name: html/reference/api/org/eclipse/remote/ui/widgets/RemoteResourceBro
+ wserWidget.html
+SHA-256-Digest: jI+p9t0cpxmQI10gIikGNyQZW+nRC1bX9wD3XKjs/T4=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnection.Servi
+ ce.html
+SHA-256-Digest: R+IxVdWro0DaVZUgV7XkE6n7/gJL8NvFW5xGBGCO7OE=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteProcess.Service.
+ html
+SHA-256-Digest: LDwV7lJ5etIqm05fqJOpP2K2kuxkL/kS/oJQIX6FsWk=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteProcessTerminalS
+ ervice.html
+SHA-256-Digest: Hori3uwc9uXngpFgj9LzCZ45QntuSZGt+okyfv/R9Qw=
+
+Name: html/reference/api/org/eclipse/remote/core/package-summary.html
+SHA-256-Digest: +RTSMY3FBe4JpwRu+wsiqbOvjG8yxDJDFQw9q3t8lTE=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnectionType.h
+ tml
+SHA-256-Digest: Lo6s2o6N++ZXdM68UWKQeeHtNA322yq8HluZOWH+MxA=
+
+Name: html/concepts/concepts.html
+SHA-256-Digest: 00YSgYix2ogOFXiufr8LqXOAMhXifg5t3Ax3+KmR7oQ=
+
+Name: html/reference/api/org/eclipse/remote/ui/dialogs/package-tree.html
+SHA-256-Digest: 5lxlfhwQMDmSMRDLE3whqtBm0HwoNQ56CsyF922j7z0=
+
+Name: META-INF/maven/org.eclipse.cdt/org.eclipse.remote.doc.isv/pom.xml
+SHA-256-Digest: fjt8vgoa6FF2UUZ6uzNhUbJb84j9EKQNOinPYCGxkhA=
+
+Name: html/reference/api/org/eclipse/remote/serial/core/SerialPortConnec
+ tion.html
+SHA-256-Digest: VRO7R64qnO0avXjr3B8RmYcsNKkv02PdNGgQU3EH6DM=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnection.Servi
+ ce.Factory.html
+SHA-256-Digest: ILAAYzbmbCkD/UVPgtDYudLuahyw5x8nPLhG8cDesug=
+
+Name: html/reference/api/script-dir/jquery-ui.min.css
+SHA-256-Digest: xf7t5EaXYaKAeAayLbPSYKpxkEi/gRxl3v136e+MBBg=
+
+Name: html/reference/api/org/eclipse/remote/ui/widgets/RemoteFileWidget.
+ html
+SHA-256-Digest: 0UrhZFYXkDwEMz3D2Cft5YggZ+tPwO+die50fbuk4OQ=
+
+Name: html/reference/api/resources/x.png
+SHA-256-Digest: /Y0jOFkgUDWi7OatAQ9hfDBuJVUaqcXqHTVq5PgKXD0=
+
+Name: html/reference/api/org/eclipse/remote/console/package-tree.html
+SHA-256-Digest: cgjFeqgzF7WIQ9hvFlxJFmzciXsbdT7PtoCjoz7w8a4=
+
+Name: html/reference/api/index.html
+SHA-256-Digest: dXOUYpFGd+t+Usrz+FhtuvGnxyOIcaPWwqNQKD66XbM=
+
+Name: html/reference/api/org/eclipse/remote/ui/widgets/RemoteConnectionW
+ idget.WidgetListener.html
+SHA-256-Digest: RYRi8VOVXSOcsWTqCLSTAkZ2ny+SUmS4P0uvzhwTCvM=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnectionType.S
+ ervice.Factory.html
+SHA-256-Digest: gHT3RS74Lk+NdTm4qImZ3LNgR7zo4NEnyrx3JL4FtZg=
+
+Name: html/reference/api/org/eclipse/remote/ui/AbstractRemoteUIConnectio
+ nService.DefaultLabelProvider.html
+SHA-256-Digest: Pi/WATgZIy+MERfzeyCqJMZM3/1v6SyY8HMnqG2lcVE=
+
+Name: html/reference/api/org/eclipse/remote/console/actions/package-tree
+ .html
+SHA-256-Digest: kG/YTkl9wzDCrp7tJdn3YzTPpRpZwUPLLauyVFDHZUU=
+
+Name: html/reference/api/org/eclipse/remote/telnet/core/TelnetProtocol.h
+ tml
+SHA-256-Digest: SIXjqUy8Jw0FgfJw7PUjgcyaFgmj81AIhfICBAH3ET0=
+
+Name: html/reference/api/org/eclipse/remote/telnet/core/package-tree.htm
+ l
+SHA-256-Digest: uP6FUfQ7I0T6+rupFw+cNoM2m8pKeT0GT9OL+d9Jt6k=
+
+Name: html/reference/api/org/eclipse/remote/core/exception/UnableToForwa
+ rdPortException.html
+SHA-256-Digest: /7QhJCRpED/kIYVJqDcSvTnRZU0gJRpUDChFvO79QdE=
+
+Name: html/reference/api/script-dir/jquery-ui.min.js
+SHA-256-Digest: xYjJ4Uqg5rPBAA/qnT7OXOrI+te/hHjawax7eNqPu4w=
+
+Name: html/reference/api/org/eclipse/remote/core/exception/ConnectionExi
+ stsException.html
+SHA-256-Digest: lNH51ZyPzY6Hi/qcy7X2//dg/VYU/4q7fW7qKcTxDU4=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteProcess.Service.
+ Factory.html
+SHA-256-Digest: dMv+G+1SvE4Kn+UMNFAad50jpyNpjJd/QHRSxcD5dtk=
+
+Name: toc.xml
+SHA-256-Digest: 2fucVZSGgx5iZ6V71wNngpH7mOcnMVoTYTjz27Z9qyY=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemotePortForwardingSe
+ rvice.html
+SHA-256-Digest: MRn3DtwEs5jk6AeQrM2HfZl+F+ldpYyv1UdtKC6+QFw=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnectionWorkin
+ gCopy.html
+SHA-256-Digest: AGchoEuG3v1NzEjF/208gGA+E+4Ppgz4hOvHJYGwBik=
+
+Name: html/reference/api/org/eclipse/remote/telnet/core/TelnetConnection
+ .html
+SHA-256-Digest: 2Y9WC3mU+hJNOQPNqFu3v69K+YGyc2zRA6/qFL5HINs=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnectionHostSe
+ rvice.html
+SHA-256-Digest: I1n3aeCxPwXw95cnnHZJ7zZsiJw8MK6n7yToG0ZRdaA=
+
+Name: html/reference/api/org/eclipse/remote/serial/ui/package-summary.ht
+ ml
+SHA-256-Digest: XSc5RhZxLr3w5Pr/yuLkdKokVVMhDi3wzuhgmzo4l4Y=
+
+Name: html/reference/api/module-search-index.js
+SHA-256-Digest: YY2yljCkxMP5hxBbZKS8qcD9ioUhixqvnqDjfYwRe3Q=
+
+Name: html/reference/api/org/eclipse/remote/console/actions/package-summ
+ ary.html
+SHA-256-Digest: niCGBdlk+389SNn3GjOpgl//EmaI0dA8Zy7aoijZpPs=
+
+Name: html/reference/api/allclasses-index.html
+SHA-256-Digest: YcGgQTM8SMaJwjYf1CgS6oo1I87yseCm9Qohnbj9Sks=
+
+Name: html/reference/api/script.js
+SHA-256-Digest: M1EOgTFT73M24M2u8i0Vxef3OW18HY2pOyBFtWlkUfk=
+
+Name: html/reference/api/search-page.js
+SHA-256-Digest: MfK5lDltB9owlOcCzi6EBSzQXAtvbSqSzKMyEZsPzUo=
+
+Name: html/reference/api/serialized-form.html
+SHA-256-Digest: 5xxw/k6sFLdczSES6lxtt8AFlNKAicR8aVQZwjjuV3g=
+
+Name: html/reference/api/search.js
+SHA-256-Digest: 7dHmbSPBfOAxyZgiWhTnfx00/NQchIYRjuvZohe3B50=
+
+Name: html/reference/api/org/eclipse/remote/ui/dialogs/package-summary.h
+ tml
+SHA-256-Digest: 3du8h+dyCHBYIqJ7bFQAi2jssET5oad86O913L0MALA=
+
+Name: html/reference/api/org/eclipse/remote/ui/widgets/RemoteDirectoryWi
+ dget.html
+SHA-256-Digest: SeePdNMRFBiTVx2uiByzXNhJOkmaYqQmec96S+dTrpA=
+
+Name: html/reference/api/org/eclipse/remote/telnet/core/TelnetConnection
+ .Factory.html
+SHA-256-Digest: UM4cIXjjtmTI/S+8MciH1QOsugjQJHkMKfAhH6Ua8vk=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteResource.html
+SHA-256-Digest: gz47tpCRRG96M/wTaQvGtITHnlL0Pe8ZSnhTLnJFiCg=
+
+Name: html/reference/api/org/eclipse/remote/ui/IRemoteUIConnectionWizard
+ .html
+SHA-256-Digest: qr51/blFT//E7mZPpbsRH8ydBWCSYSlJ22QvENaULuc=
+
+Name: html/reference/api/allpackages-index.html
+SHA-256-Digest: /9puWmJrPPX0+7NXV0Foe7YGIvpC6DImmBocNaEM4C4=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteProcess.html
+SHA-256-Digest: xD3JVx5DR3Ut4FpJGQgQeaVEWuePE3Ugcfunpk230Yw=
+
+Name: html/toc.html
+SHA-256-Digest: 5qaK5J1J3INr21KUq6sZtPfGzgQYUiVvFtjZ4JeHXSA=
+
+Name: html/reference/api/org/eclipse/remote/core/exception/RemoteConnect
+ ionException.html
+SHA-256-Digest: L1yksgF7WldWudT5MP3wnth4A1js7diRv42yUpXVG10=
+
+Name: html/reference/api/org/eclipse/remote/console/actions/ConsoleActio
+ n.html
+SHA-256-Digest: atgrJooP3Iud0VR0pehWUQLiIOYx0fo7o4TeMJ8UV9Y=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteProcessBuilder.h
+ tml
+SHA-256-Digest: +N8Rgl8Y0y/hq5H3HEQZ26ocuhmD+mFL+DeXXj5Nviw=
+
+Name: html/reference/api/org/eclipse/remote/serial/ui/SerialPortConnecti
+ onBlock.SerialBlockUpdateListener.html
+SHA-256-Digest: OR3C34yfR5c6JPWwCWPEaALOATug6AVGm5nQLGV5ynA=
+
+Name: html/reference/api/org/eclipse/remote/telnet/core/package-summary.
+ html
+SHA-256-Digest: ZmtZDO7++rMlbalZnDJABXojzBKcZlCQxGFFyipRr3w=
+
+Name: html/reference/api/index-all.html
+SHA-256-Digest: CiQJyGcGPrUKvuDx7M5CF1OjveLGdzdyD3CpWFxDruI=
+
+Name: html/reference/api/org/eclipse/remote/ui/RemoteUIFileService.Facto
+ ry.html
+SHA-256-Digest: ErCD0EqQKywlLRc58OH/8bSDITOefSMxqNxsLGjBT9s=
+
+Name: html/reference/api/org/eclipse/remote/core/launch/IRemoteLaunchCon
+ figService.html
+SHA-256-Digest: hw0GdpuiP17jIRcu6eokQLZeBHJ+cL/JyetPCnYRmyY=
+
+Name: tocsamples.xml
+SHA-256-Digest: e46cIDnmDTOKMlLrzBifwBN+cvA4t3DubTBZj266+GU=
+
+Name: html/reference/api/org/eclipse/remote/ui/IRemoteUIConnectionServic
+ e.html
+SHA-256-Digest: WxJACGhwjBe+L7/G7uhNc3z/0wCnGM9PPyEErUXQUBQ=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnectionChange
+ Listener.html
+SHA-256-Digest: F9qg/wT2c592haH5XzN3Sj0mvJ2EaREomMpgw/s3rnU=
+
+Name: tocgettingstarted.xml
+SHA-256-Digest: qqdPSaNum+qyxDyfEfhkc97jomz2EdoeSrG3agEGri4=
+
+Name: META-INF/maven/org.eclipse.cdt/org.eclipse.remote.doc.isv/pom.prop
+ erties
+SHA-256-Digest: tLAmgsHW5BiBxrydIFuNofoJYLkZMZGSzCQXT2e2v/k=
+
+Name: html/reference/api/type-search-index.js
+SHA-256-Digest: S9084NKBjKB1oZJJeXe02JxuYT4QcW5/di58cKGBvTE=
+
+Name: html/reference/api/link.svg
+SHA-256-Digest: GpgtFM3SyA6Cwcj/YM+AjrSfRn1W96X0vfIEGR62PJU=
+
+Name: html/reference/api/org/eclipse/remote/serial/ui/NewSerialPortConne
+ ctionWizard.html
+SHA-256-Digest: f1uy12CK6J736eN3XziFizW9Dl6eWZNW8r2DSLaW/y4=
+
+Name: html/reference/api/org/eclipse/remote/serial/ui/package-tree.html
+SHA-256-Digest: nDr2FQMonNN3gRlJ1MfM5J4jFASRuXzgP10kRl//6AI=
+
+Name: html/reference/api/org/eclipse/remote/core/launch/package-summary.
+ html
+SHA-256-Digest: vNVGE1+a2265WVbuTNrOwukkjzo1pbb3xWE3Xj/rUGY=
+
+Name: html/reference/api/resources/glass.png
+SHA-256-Digest: FMYQ48UEFJstZlPYjrbaQJuOJBm3BkiavhzPFo6xOEM=
+
+Name: html/reference/api/help-doc.html
+SHA-256-Digest: nw+qPFzmqs/3xJqKoKdbk9OtHSfBVvjCc/dT3KElhF4=
+
+Name: html/reference/api/tag-search-index.js
+SHA-256-Digest: n2exCgx4oj99F3wY7UqmuE/PTrmTNI1cs/6ReSredco=
+
+Name: html/samples/examples.html
+SHA-256-Digest: PSP6a7DsMuWluer014aH0mgPd5/dJTaYS2w8GUd+tEU=
+
+Name: html/reference/api/org/eclipse/remote/serial/core/SerialPortComman
+ dShell.html
+SHA-256-Digest: DtC3rhIKa1nYocH1PAvbQh4OEMOzeWLi4enkJJ9/nzU=
+
+Name: html/reference/api/org/eclipse/remote/ui/widgets/package-summary.h
+ tml
+SHA-256-Digest: 5XupiDb4bAFz9IaM5JbO0UhJBiE38e0sX0T7swM+C8Q=
+
+Name: html/reference/api/org/eclipse/remote/core/launch/package-tree.htm
+ l
+SHA-256-Digest: A4a6a6F4hEPhQJCWWxXXNry6uShsZYM8IHvBJe/0rws=
+
+Name: html/reference/api/org/eclipse/remote/telnet/core/TelnetCommandShe
+ ll.html
+SHA-256-Digest: qYNBawlOIfuXp91GP8lboC5yT8khO5WExMuGO9ATI58=
+
+Name: html/reference/api/org/eclipse/remote/serial/ui/SerialPortConnecti
+ onPropertyPage.html
+SHA-256-Digest: 6D71/nEI6Ws2Oc+kN7PT3G+/VmtGrFDteea16iCLyDA=
+
+Name: html/reference/api/element-list
+SHA-256-Digest: EUPbybRBdswh3O7KEFphLHWBonNBWosvbWODjd1lf9I=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteFileService.html
+SHA-256-Digest: PgtDdM1h4dpMzKbtWQu0G1rhL1G561YzXjj0xPuX5wQ=
+
+Name: html/reference/api/org/eclipse/remote/core/exception/package-tree.
+ html
+SHA-256-Digest: lv7jC2jJK/ZZzTXvHdXrvPjcyD6CA7U4rwGzlVyLoqI=
+
+Name: html/reference/api/org/eclipse/remote/ui/widgets/RemoteConnectionW
+ idget.html
+SHA-256-Digest: 2NSgK6U+knOmHyy00Xjf4dfRijxisvrxkVghQeXD3ig=
+
+Name: html/reference/api/org/eclipse/remote/serial/ui/SerialPortConnecti
+ onBlock.html
+SHA-256-Digest: iKpibKXt/RyPkILP3hioSAT+mhK29Qp1LA7tLar5+xk=
+
+Name: html/reference/api/org/eclipse/remote/core/RemoteConnectionChangeE
+ vent.html
+SHA-256-Digest: TOGFKapFHs/fihfAoAywCmh7FV8s0Gh6Y3CR0fhT9Ew=
+
+Name: html/reference/api/constant-values.html
+SHA-256-Digest: K8uu9qP6uC8hu5HGGT35t+p0F04paYLVsEYJlFhoCxw=
+
+Name: html/reference/api/org/eclipse/remote/ui/package-summary.html
+SHA-256-Digest: /aFjfQjcmPD73+ugdXMqWgXnztflP7h635S9mZyJLmQ=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnectionContro
+ lService.html
+SHA-256-Digest: CK05X1xzSl6fOWvgZ/OJyGX3TQf2hJ6FhA/1JmvGOkE=
+
+Name: html/reference/api/search.html
+SHA-256-Digest: 7jHRxWltw7uhlmgheiEGlOxoMoyq+bxzLXS3atxFhj4=
+
+Name: html/reference/api/org/eclipse/remote/serial/core/SerialPortConnec
+ tion.Factory.html
+SHA-256-Digest: ZGfrllTPDjb/4hR7saXAcCUzAafeLdbVrPNBiVGGRiA=
+
+Name: html/reference/api/legal/ASSEMBLY_EXCEPTION
+SHA-256-Digest: 9oixi7bRGP129FfwR7hmGlZDo0RRxon6ohYuRLf7BW0=
+
+Name: html/reference/api/org/eclipse/remote/core/IUserAuthenticatorServi
+ ce.html
+SHA-256-Digest: 6pIGSrL7e8ERKK+KHez8WvEnLlQwk0rWPKOk2UF5iC8=
+
+Name: html/reference/api/legal/jqueryUI.md
+SHA-256-Digest: 3Jbq5bFQbCpKT7NIym5RsCTbN2jiiUGA77eljsLiXlY=
+
+Name: html/gettingstarted/intro.html
+SHA-256-Digest: vMhK5Lb0lKsTpSWa22W/1Vod7cuzUrhMKJdovXQ9J1k=
+
+Name: html/reference/api/org/eclipse/remote/console/TerminalConsoleUtili
+ ty.html
+SHA-256-Digest: 76//MrD3WP4956NireJRQdymVs8dHx83pRPnvCQdDWM=
+
+Name: html/reference/api/org/eclipse/remote/core/exception/PrivilegedPor
+ tException.html
+SHA-256-Digest: XG6pWfVFpfKhOt3zSLEGojQobE4P0PtmNHdHperzQJU=
+
+Name: html/reference/api/org/eclipse/remote/core/RemoteServicesUtils.htm
+ l
+SHA-256-Digest: 5LJezlIGMjxAyKGfXHkK/7kCITovfHKgAyc8L+iJtOg=
+
+Name: html/reference/api/org/eclipse/remote/ui/widgets/package-tree.html
+SHA-256-Digest: DZH9P7x9v+zcD0ROu3f2fS6U3TgdPcIGpfjG+zyxdKU=
+
+Name: html/reference/api/org/eclipse/remote/ui/AbstractRemoteUIConnectio
+ nService.html
+SHA-256-Digest: oB9Iv0+jaQW+rB4P2RWolGdXnifoY2Rom5NgLBrAwDU=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnection.html
+SHA-256-Digest: SkdSqa6jIyit3AUfW2g+EnSN2qUy+56cDcnym8ufIsg=
+
+Name: html/reference/api/org/eclipse/remote/core/exception/package-summa
+ ry.html
+SHA-256-Digest: O7B85oa73wTtALRNGT28LsArNYhXvH6BWIymOrrwuxI=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteProcessControlSe
+ rvice.html
+SHA-256-Digest: Nceg9/7AroUFczunKQ2paRAvIoSxB5QYxyuWitDM988=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteServicesManager.
+ html
+SHA-256-Digest: 2cySHznfMZM3QiZhmm3M+h02PksbOO6AatweM3XCfYw=
+
+Name: html/reference/api/org/eclipse/remote/ui/IRemoteUIFileService.html
+SHA-256-Digest: IYRroboDvXxVBDVepi+tiQI8g37lmw6Uj8NdFS/ORcA=
+
+Name: html/reference/api/org/eclipse/remote/serial/core/package-tree.htm
+ l
+SHA-256-Digest: ZzEUaOIa4o1cdV3m3d5d5oz9xpUc5Cvw4yx9Uvc0nsg=
+
+Name: html/reference/api/org/eclipse/remote/serial/ui/NewSerialPortConne
+ ctionWizardPage.html
+SHA-256-Digest: fWnNw9vr5iP3E7YeOj1gPSgxEXrBreWd9JntEe7UlU8=
+
+Name: html/reference/api/overview-tree.html
+SHA-256-Digest: L5GxsHkrBZkEgrKJq3rggFKsoCdxUHEMRSkpdiueLlE=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteProcessSignalSer
+ vice.html
+SHA-256-Digest: luTjM2AmJ6qd05JzWLZYAHdqQORi8WVYM14xPEksmRs=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemotePreferenceConsta
+ nts.html
+SHA-256-Digest: wZZWpOsBw/lEJYSUNnXid72x3nMjnoKh3qd9n88/7JA=
+
+Name: html/reference/api/org/eclipse/remote/core/exception/AddressInUseE
+ xception.html
+SHA-256-Digest: Yu/fmgOGJLUP1GxApwHBQ8VvuCaetPUhOZExGgy3uzM=
+
+Name: html/reference/api/org/eclipse/remote/console/package-summary.html
+SHA-256-Digest: OXh503/VwYeasxMxP4fqRfYpNUjqwRcTD8UqHWsxeVI=
+
+Name: html/reference/api/member-search-index.js
+SHA-256-Digest: 62yukKetRHGQNCMe4TsF3XZNavuXStnypIS6PAkuh3Y=
+
+Name: html/reference/api/overview-summary.html
+SHA-256-Digest: SZQIVIJ+wQNzg5VCtDYQL/5XTnINs1fuj3U74N6kyyo=
+
+Name: html/reference/api/org/eclipse/remote/serial/core/package-summary.
+ html
+SHA-256-Digest: 6r/LRAHENLjbTOLgwDzpm6cDEUX36eXgJHb/ODNSn9I=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteProcessService.h
+ tml
+SHA-256-Digest: z6ku9IzP0jwqqJ/bM0VuJ5R0q6J0uCvXvIkdybOqK4M=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnectionProper
+ tyService.html
+SHA-256-Digest: wvv3Yk7Y5NVIXqEe+119a5LUBhLeZtRe3jj03gD84Lc=
+
+Name: html/reference/api/org/eclipse/remote/ui/dialogs/RemoteResourceBro
+ wser.html
+SHA-256-Digest: stClEgpquwuWuZ/CdVvnbSrXPSpYNv2xZjLx6tqxUH0=
+
+Name: html/reference/api/copy.svg
+SHA-256-Digest: f6K1oz6EDmW+TgG3kkbW3oO6LkWMLy4sLFVd9xldg2M=
+
+Name: html/reference/api/legal/ADDITIONAL_LICENSE_INFO
+SHA-256-Digest: 5hvpBamj0b6Xh1qwjX4qVFtXmGQBjeygPNfyNGB2DEY=
+
+Name: about.html
+SHA-256-Digest: VkBpxYkgR2aYq5bEWmJnDGxaECMroH8SiODouQCaGpg=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnectionProvid
+ erService.html
+SHA-256-Digest: wZVIxkq4+48aP7NoAFgaIQ/QjBrJIjWivjfZJf6Bfmo=
+
+Name: html/reference/api/org/eclipse/remote/core/RemoteConnectionPropert
+ yTester.html
+SHA-256-Digest: C805I3k1NPAKCwEcyUWV3R2uQjgnXYLPRWQzIdsDBDw=
+
+Name: html/reference/api/script-dir/jquery-3.7.1.min.js
+SHA-256-Digest: Jn74oFpfN0EP6WER5rWe0Rtnz61Ifyr5dFbd3toh0f0=
+
+Name: html/reference/api/org/eclipse/remote/core/package-tree.html
+SHA-256-Digest: JroeVhCCbKgUb8MRgtBGlHW8TPjzGbm/SR4Wj3DZ0XY=
+
+Name: html/reference/api/org/eclipse/remote/core/AbstractRemoteProcessBu
+ ilder.html
+SHA-256-Digest: 0mYFoNOpNHavZMI+K1UJk4WGIeek+ysoDJHKwiUJ/9c=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteCommandShellServ
+ ice.html
+SHA-256-Digest: 3tXqo72p6YyxRf16MtZktX5kRFq5aQqCaDpxRsSl7tM=
+
+Name: html/reference/api/org/eclipse/remote/core/IRemoteConnectionType.S
+ ervice.html
+SHA-256-Digest: Vfpi5Wpk/S+Rf/1kDcCLsuVH7DdF+tVDJnJMIiLeO0s=
+
+Name: html/reference/api/org/eclipse/remote/ui/package-tree.html
+SHA-256-Digest: vNHEzo1MeJkUoFFEdy2Exy/UU9Rad1X7bzLJeSSDPmQ=
+
+Name: html/reference/api/legal/jquery.md
+SHA-256-Digest: OiVgFrLIdo/WM99rqX768Jp3MwDHjmftSTanSxsJOUA=
+
+Name: tocconcepts.xml
+SHA-256-Digest: kWbN5n08Q+C6LCTldkiL/hWpADB05bKX/tW/scpCP+M=
+
+Name: html/reference/api/org/eclipse/remote/ui/IRemoteUIConstants.html
+SHA-256-Digest: BcfVPvM0x/Er6H4PV+ODL75xaCeDZePVow6orTrxEKw=
+
+Name: html/reference/api/org/eclipse/remote/serial/core/ISerialPortServi
+ ce.html
+SHA-256-Digest: m3V0YSNgH6bcx3dQ6yeCfO+UrzbCbBK3S1p6SV2OQzI=
+
+Name: html/reference/api/org/eclipse/remote/core/RemoteProcessAdapter.ht
+ ml
+SHA-256-Digest: U+9NpbaBgVbXZpHMRmk2yUs9tduOwTp1H5QaPDcmT70=
+
+Name: html/reference/api/package-search-index.js
+SHA-256-Digest: KG7one8WyoOGTITSWyAD7QeDYguDSy1aHvm1rEQx14U=
+
+Name: tocreference.xml
+SHA-256-Digest: 4SXTHH8VyezFJWx4LHuFBCmtzUCQXL0WQQynFHO0QzE=
+
+Name: html/reference/api/legal/LICENSE
+SHA-256-Digest: wNde5Jok0YoSx50AaRZj668i4drINyTHhMja2R8G6oo=
+
+Name: html/reference/api/org/eclipse/remote/console/ITerminalConsole.htm
+ l
+SHA-256-Digest: L+IXWfu/dt9dn35Rk+ShZVxFnwd6JtOu8s0O+CimI2g=
+
+Name: html/reference/api/org/eclipse/remote/ui/RemoteUIFileService.html
+SHA-256-Digest: T77GmFJnFLVtmLih+GyODn71Cm5Mk1Z0RqJXjjSUluc=
+
+Name: html/reference/api/stylesheet.css
+SHA-256-Digest: lAXRaIWYFbcwXBzoJNSm5y0mW4GX/BNuPYDAS0oCX4c=
+
+Name: html/reference/api/org/eclipse/remote/core/IProcessFactory.html
+SHA-256-Digest: nY6dJBm+dbcbUS0ZEFk+41YVPPfoY3a1/qNlia9eNFc=
+
+Name: html/reference/api/org/eclipse/remote/console/actions/IConsoleActi
+ onFactory.html
+SHA-256-Digest: 6E3hrEuFT27Ce2VvxxnbxE64ZVB1F8IMo/dYASutSIk=
+

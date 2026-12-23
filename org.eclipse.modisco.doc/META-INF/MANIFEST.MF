@@ -1,0 +1,97 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.1
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %Bundle-Name
+Bundle-SymbolicName: org.eclipse.modisco.doc;singleton:=true
+Bundle-Version: 1.6.0.v20260303-1546
+Bundle-Activator: org.eclipse.modisco.doc.internal.Activator
+Bundle-Vendor: %Bundle-Vendor
+Require-Bundle: org.eclipse.core.runtime,org.eclipse.help;bundle-version
+ ="3.5.0",org.apache.ant;bundle-version="1.7.1"
+Bundle-ActivationPolicy: lazy
+Automatic-Module-Name: org.eclipse.modisco.doc
+Eclipse-SourceReferences: scm:git:https://git.eclipse.org/c/mmt/org.ecli
+ pse.modisco.git;path="org.eclipse.modisco.doc";commitId=8329315539f268c
+ af00bab09fc46e9dace6e43dc
+Bundle-License: Eclipse Public License v2.0
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=1.8))"
+
+Name: img/MoDisco_ModelOpenSourceInEditor.png
+SHA-256-Digest: qh1APZpF0bZn7do53AtxhzUC8uqWAKItBbRirRq+eZ4=
+
+Name: plugin.xml
+SHA-256-Digest: I/ZLoDJF92EREYWAWgIN+OqnMqehpLtGlt7owcB1pQs=
+
+Name: img/MoDisco_CreateJavaQueryImplementationClass.png
+SHA-256-Digest: YVO7HwmeGS8uW85PZOFd5gYZjpnsQssmyDi877+VkWY=
+
+Name: org/eclipse/modisco/doc/internal/GenerateApiJavadocTask.class
+SHA-256-Digest: VS+5yxCf7dAXH61azikKSgmE99PJ9E7++VNgv69h96k=
+
+Name: img/MoDisco_BrowseInTextEditor_SourceCode.png
+SHA-256-Digest: eaKOqwRWE6t644Gn83vBHXAS01yM7ViI20ZQJ3JKUzc=
+
+Name: img/MoDisco_DiscoveryParameters.jpg
+SHA-256-Digest: YCVtvvNkDTkTXO7btjFrkfNeILKmjT88wHj3wKO2F/U=
+
+Name: img/MoDisco_createModelQueryWizard.png
+SHA-256-Digest: Hy1Up3I6Xwh41vyZepPatu6BoZpPkhjnugR1T2CxAzY=
+
+Name: img/Customization_example.png
+SHA-256-Digest: d6NUazNw9SnsGAw85Tq22cEZC3QNasLhozOUd4PyPHI=
+
+Name: img/ProjectExplorerWithModelContents.png
+SHA-256-Digest: XfHabya6NbPPoru0SxZwiPbplsNsx0GdDfm7fL0giM8=
+
+Name: maintoc.xml
+SHA-256-Digest: GvkJRA+DF31A1FLJCX6vGxZJO1DluMtwC7kzOBPs89s=
+
+Name: img/MoDiscoBrowser_Element_id.gif
+SHA-256-Digest: P5MfK7FIlrvJJtIOi2HEZPuyTQsXgGbmOE+/hM53WGM=
+
+Name: img/DialogLoadMoDiscoResource.png
+SHA-256-Digest: /+F8BjJdf+dDLsgGCGO4a/ZLG1tcNIIgSteRrdzCLMI=
+
+Name: img/MoDisco_ModelBrowser_FormsLook.png
+SHA-256-Digest: xYh+tAD4TR8j9kKIzbOykOuIJ5OFq/VVxD30DgOWGOQ=
+
+Name: mediawiki/new_and_noteworthy.html
+SHA-256-Digest: B9DK36/BWCLrcq1joOVT4XiLOrVw9x26AmCcUiYPsUg=
+
+Name: about.html
+SHA-256-Digest: Wuk3pWkPTyxjAsY2n7udV7QW3PhHqBZLmn25Z/Z7Vk4=
+
+Name: org/eclipse/modisco/doc/internal/Activator.class
+SHA-256-Digest: bwsAh7iOxqAJV+kGRn6l8Sff0+3xaChhyyKsoMU7F3U=
+
+Name: javadoc/empty.txt
+SHA-256-Digest: 47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+
+Name: img/MoDisco_ModelBrowser_SortLinksByType.png
+SHA-256-Digest: e3ZmCU3wKs1dvdZuc1Hgn48RYg9yyXhsYr7+P2RWNSs=
+
+Name: img/MoDisco_ModelBrowser_Ordering.png
+SHA-256-Digest: 4zmPbkKTuy6OQ/G9l4y9HYpgEnNlpicPYnELFbl2S7M=
+
+Name: img/MoDisco_Queries_Tooltip.png
+SHA-256-Digest: muiTFMcWcYSCWaABEDhLThWkHg0EmuVuhNef1g6ph5Y=
+
+Name: img/MoDisco_ModelBrowser_ShowOrdering.png
+SHA-256-Digest: kO7JY+2hV72nT8C2RxbipHVT9nEcsqdfkFw/HSvA+lw=
+
+Name: mediawiki/API_policy.mediawiki
+SHA-256-Digest: YSL1JnjdqGCYNLJ5W4XIza8wogcTs6rbopUXon+SIy8=
+
+Name: img/MoDisco_javaCodeAfterCreateJavaQueryWizard.png
+SHA-256-Digest: yZBMWuvPHmSjqySIRe7R1Y+pJeqVC3oGwrPwzkkAjb8=
+
+Name: mediawiki/API_policy.html
+SHA-256-Digest: PmR/9E7lf/yVQSsBoicBIftD0jX5G5OHwIxLHzutXk0=
+
+Name: mediawiki/new_and_noteworthy.mediawiki
+SHA-256-Digest: FMM1I80S8C8ZMbVW0w7WsqgN4mVj9A6rQTWCNTbi0D0=
+
+Name: OSGI-INF/l10n/bundle.properties
+SHA-256-Digest: IzMgfLoi0StU9LccrUA6uu6eV0pZ2ckBm1Iu1ln7+i4=
+
